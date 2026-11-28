@@ -1,182 +1,248 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ALL 4 HIM RECORDS | Music With a Purpose</title>
+
 <style>
-* { box-sizing: border-box; }
+:root {
+  --violet: #50318C;
+  --lime: #D0F77B;
+  --deep: #211335;
+  --white: #F5F5F5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  font-family: Georgia, serif;
-  color: #fff5dc;
-  background: #190b35;
+  font-family: Arial, sans-serif;
+  color: var(--white);
+  background: var(--deep);
   text-align: center;
 }
-header {
-  padding: 22px 12px;
-  background: #260b4a;
-  border-bottom: 3px solid #dcb45b;
-}
-.logo {
-  color: #f5ce72;
-  font-size: clamp(27px, 7vw, 52px);
-  margin: 8px 0;
-}
-.tagline {
-  color: #fff2c8;
-  font-size: 19px;
-}
+
 .hero {
-  min-height: 520px;
-  padding: 85px 20px;
-  background:
-    linear-gradient(to bottom,
-      rgba(36,10,77,.65),
-      rgba(70,22,105,.28),
-      rgba(20,7,46,.9)),
-    linear-gradient(to bottom,
-      #32135c 0%,
-      #a64b83 32%,
-      #ffc477 53%,
-      #d9935e 57%,
-      #25648c 60%,
-      #102b55 100%);
-}
-  .hero {
+  width: 100%;
+  aspect-ratio: 3 / 1;
   background-image: url("file_00000000b1e48212808a843788e2e529.png");
   background-size: contain;
-    aspect-ratio: 3 / 1;
-min-height: 0;
-padding: 0;
   background-position: center;
   background-repeat: no-repeat;
-  background-color: #190b35;
-  }
-.hero h2 {
-  color: #ffe29a;
-  font-size: clamp(30px, 8vw, 54px);
-  text-shadow: 2px 3px 8px #240a43;
+  background-color: var(--deep);
 }
-.hero p {
-  font-size: 20px;
+
+.welcome {
+  padding: 45px 20px;
+  background:
+    radial-gradient(ellipse at bottom left,
+    #50318C 0%, transparent 55%),
+    radial-gradient(ellipse at bottom right,
+    #50318C 0%, transparent 55%),
+    linear-gradient(180deg, #211335, #50318C, #211335);
+  border-top: 2px solid var(--lime);
+  border-bottom: 2px solid var(--lime);
+}
+
+.welcome h1 {
+  color: var(--lime);
+  font-size: clamp(30px, 8vw, 54px);
+  font-style: italic;
+  margin: 0 0 20px;
+  text-shadow: 0 0 18px #D0F77444;
+}
+
+.welcome p {
+  font-size: 18px;
   line-height: 1.7;
   max-width: 650px;
-  margin: 20px auto;
+  margin: 0 auto 25px;
 }
+
 .button {
   display: inline-block;
-  margin: 15px;
-  padding: 14px 28px;
-  color: #2b1248;
-  background: #f5c76d;
-  border-radius: 30px;
+  padding: 16px 30px;
+  margin: 15px 0;
+  color: var(--deep);
+  background: linear-gradient(
+    180deg, #E7FFAC, #D0F77B, #A8DC46
+  );
+  border: 2px solid var(--lime);
+  border-radius: 40px;
   text-decoration: none;
+  font-size: 19px;
   font-weight: bold;
+  box-shadow: 0 0 22px #D0F77666;
+  transition: transform 0.2s;
 }
+
+.button:hover {
+  transform: scale(1.04);
+}
+
+.button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 5px;
+}
+
 section {
-  padding: 55px 20px;
+  padding: 45px 20px;
 }
+
 section h2 {
-  color: #f5ce72;
-  font-size: 30px;
+  color: var(--lime);
+  font-size: clamp(25px, 5vw, 34px);
+  font-style: italic;
+  margin: 0 0 20px;
 }
+
 .music {
-  background: #29104d;
+  background: linear-gradient(
+    145deg, #211335, #50318C, #211335
+  );
+  border-bottom: 2px solid var(--lime);
 }
+
 .message {
   max-width: 650px;
   margin: auto;
   line-height: 1.8;
   font-size: 18px;
 }
-footer {
-  background: #110723;
-  padding: 30px 15px;
-  border-top: 2px solid #dcb45b;
-  color: #f5ce72;
+
+.live {
+  color: var(--lime);
+  font-size: 21px;
+  font-weight: bold;
+  font-style: italic;
+  margin-bottom: 0;
 }
 
-.welcome {
+#our-mission {
   background: linear-gradient(
-    180deg,
-    #260b4a 0%,
-    #4b146e 55%,
-    #190b35 100%
+    180deg, #211335, #35205D, #211335
   );
-  padding: 45px 20px;
-  text-align: center;
-  border-top: 3px solid #dcb45b;
-  border-bottom: 3px solid #dcb45b;
 }
 
-.welcome h2 {
-  color: #ffe29a;
-  font-size: clamp(30px, 8vw, 48px);
-  text-shadow: 2px 3px 8px #240a43;
-  margin: 0 0 20px;
+.player-frame {
+  max-width: 950px;
+  margin: 25px auto 0;
+  padding: 6px;
+  border: 2px solid var(--lime);
+  border-radius: 20px;
+  box-shadow: 0 0 20px #D0F77644;
+  overflow: hidden;
 }
 
-.welcome p {
-  color: #fff2c8;
-  font-size: 18px;
-  line-height: 1.7;
-  max-width: 650px;
-  margin: 0 auto 25px;
+.player-frame iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
 }
-  
+
+.purpose {
+  background: linear-gradient(
+    160deg, #211335, #50318C, #211335
+  );
+}
+
+footer {
+  padding: 30px 15px;
+  background: #150D24;
+  border-top: 2px solid var(--lime);
+  color: var(--lime);
+  line-height: 1.6;
+}
+
+footer p {
+  margin: 8px 0;
+}
+
+footer strong {
+  font-size: 20px;
+}
+
+@media (max-width: 600px) {
+  section {
+    padding: 35px 15px;
+  }
+
+  .welcome {
+    padding: 35px 20px;
+  }
+
+  .message {
+    font-size: 16px;
+  }
+}
 </style>
 </head>
+
 <body>
 
-
-
 <main>
-  <div class="hero">
-    </div>
-<div class="welcome">
-    <h2>Hallelu-Yahuah!</h2>
+
+  <div class="hero"
+    role="img"
+    aria-label="ALL 4 HIM RECORDS — Music With a Purpose">
+  </div>
+
+  <div class="welcome">
+    <h1>Hallelu-Yahuah!</h1>
+
     <p>
       Welcome to ALL 4 HIM RECORDS.
       Music created to honor Yahuah,
       share truth, and encourage
       hearts around the world.
     </p>
-    <a class="button" href="#music">
-      Explore Our Music
+
+    <a class="button"
+       href="https://music.all4himrecords.com">
+      &#9654; Explore Our Music
     </a>
   </div>
 
   <section id="music" class="music">
     <h2>Our Music</h2>
+
     <p class="message">
       Songs of praise, testimony,
       Scripture, and encouragement.
-      Our music collection is coming soon.
+    </p>
+
+    <p class="live">
+      Our music player is now live!
     </p>
   </section>
 
-<section id="our-mission">
-  <h2>Our Mission — ALL 4 HIM REMIX</h2>
-  <p class="message">
-    Discover the purpose behind our music.
-  </p>
+  <section id="our-mission">
+    <h2>Our Mission — ALL 4 HIM REMIX</h2>
 
-  <iframe
-    src="https://suno.com/embed/aac0f52c-f8a7-418b-accf-a554f20740b6"
-    width="100%"
-    height="240"
-    title="ALL 4 HIM REMIX by Mr &amp; Mrs S."
-    style="border:0; border-radius:12px;"
-    loading="lazy"
-    allow="encrypted-media">
-  </iframe>
-</section>
-  
-  <section>
+    <p class="message">
+      Discover the purpose behind our music.
+    </p>
+
+    <div class="player-frame">
+      <iframe
+        src="https://suno.com/embed/aac0f52c-f8a7-418b-accf-a554f20740b6"
+        width="100%"
+        height="240"
+        title="ALL 4 HIM REMIX by Mr &amp; Mrs S."
+        loading="lazy"
+        allow="encrypted-media">
+      </iframe>
+    </div>
+  </section>
+
+  <section class="purpose">
     <h2>Our Purpose</h2>
+
     <p class="message">
       More than a record label,
       ALL 4 HIM RECORDS is dedicated
@@ -186,11 +252,12 @@ footer {
       accessible to everyone.
     </p>
   </section>
+
 </main>
 
 <footer>
-  <p>ALL 4 HIM RECORDS</p>
-  <p>Music With a Purpose.</p>
+  <p><strong>ALL 4 HIM RECORDS</strong></p>
+  <p><em>Music With a Purpose.</em></p>
   <p>all4himrecords.com</p>
 </footer>
 
